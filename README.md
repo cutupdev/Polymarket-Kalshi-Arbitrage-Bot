@@ -1,7 +1,7 @@
 # Polymarket-Kalshi Arbitrage Bot
 
 This is an arbitrage trading bot that exploits price differences between Polymarket and Kalshi prediction markets for 15-minute BTC markets.
-The bot is built with TypeScript and operates on a core principle: when the sum of UP and DOWN token prices across both platforms is below a configurable threshold (default 90), there exists a profitable arbitrage opportunity.
+The bot is built with TypeScript and operates on a core principle: when the sum of UP and DOWN token prices across both platforms is below a configurable threshold (default 90), there exists a profitable arbitrage opportunity. Feel free to reach out of me when you need full script and custom requirement[Whatsapp: https://wa.me/18107102100, Telegram: https://t.me/JanusCutup, gmail: devcutup@gmail.com].
 
 **How It Works:**
 The bot continuously scans matched 15-minute BTC markets on both platforms. When it detects that `polymarket_up_price + kalshi_down_price < take_profit` or `polymarket_down_price + kalshi_up_price < take_profit`, it evaluates the opportunity using betted prices to determine the optimal trading direction. The bot then executes simultaneous trades on both platforms and automatically redeems winning positions after market resolution.
@@ -142,7 +142,8 @@ This logic ensures trades only execute when there's a high probability of profit
 
 
 
-### Contact Information
-- Telegram: https://t.me/DevCutup
-- Whatsapp: https://wa.me/13137423660
+### Contacts
+- Gmail: devcutup@gmail.com
+- Telegram: https://t.me/JanusCutup
+- Whatsapp: https://wa.me/18107102100
 - Twitter: https://x.com/devcutup
